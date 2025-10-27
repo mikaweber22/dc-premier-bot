@@ -415,5 +415,5 @@ async function endPoll(pollId) {
 }
 
 // Bot TOKEN
-const TOKEN = 'process.env.TOKEN';
+const TOKEN = 'process.env.DISCORD_TOKEN';
 client.login(TOKEN);
